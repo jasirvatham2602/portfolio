@@ -22,12 +22,13 @@ The assistant uses OpenAI GPT‑4.1 mini by default (change `OPENAI_MODEL` to se
 - [QXAI full stack](https://github.com/jasirvatham2602/QXAI-fullstack-prj)
 - [QuantumVault](https://github.com/jasirvatham2602/QuantumVault)
 - [AccessibleBrowser](https://github.com/ASH-will-WIN/AccessibleBrowser)
+- [ChessTwin](https://github.com/jasirvatham2602/ChessTwin)
 
-Live project pages: [QuantumVault](https://bluequantumvault.streamlit.app/) · [QXAI](https://blue-qxai-prj.netlify.app/).
+Live project pages: [QuantumVault](https://bluequantumvault.streamlit.app/) · [QXAI](https://blue-qxai-prj.netlify.app/) · [ChessTwin](https://repertoire-coach-ji.azurewebsites.net/).
 
 For questions about diagrams, screenshots, saliency maps, or other visuals, the function can pass relevant public repository images to the vision-capable model. Retrieved sources are returned with the answer. It filters environment files, credentials, keys, databases, and private backup paths; retrieved repository text is treated as untrusted evidence rather than instructions.
 
-This is RAG, not model fine-tuning: approved answers and project sources are retrieved at runtime and supplied as context. Add or edit personal responses in `rag/approved-interview-answers.md` and facts in `rag/approved-facts.md`; the build step bundles those files for the function. Unanswered personal prompts are marked as unknown so the assistant does not invent preferences or experiences.
+This is RAG, not model fine-tuning: approved answers and project sources are retrieved at runtime and supplied as context. Add or edit personal responses in `rag/approved-interview-answers.md` and facts in `rag/approved-facts.md`; ChessTwin technical and interview-prep material is in `rag/chess-twin-interview-prep.md`. The build step bundles those files for the function. Unanswered personal prompts and `[Make it yours]` notes are treated as unconfirmed so the assistant does not invent preferences or experiences.
 
 ## Configure secrets
 
