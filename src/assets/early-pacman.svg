@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Blue Pac-Man</title>
+  <desc id="desc">Pixel-art yellow Pac-Man in a black maze with bright blue walls, pellets, and red, pink, and cyan ghosts.</desc>
+  <rect width="720" height="320" fill="#030405"/>
+
+  <!-- Walls form the edges of the corridors; open pellet lanes stay clear. -->
+  <g fill="none" stroke="#064cff" stroke-width="18" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M65-12v88H0M342-12v100H160M399-12v100h174M665-12v88h55"/>
+    <path d="M0 238h60v94M180 230h220v102M510 230h105M665 280v52"/>
+    <path d="M284 108v118"/>
+  </g>
+
+  <!-- Pellet rows. -->
+  <g fill="#f6d45d">
+    <path d="M103 24h14v14h-14zM141 24h14v14h-14zM179 24h14v14h-14zM217 24h14v14h-14zM255 24h14v14h-14zM293 24h14v14h-14z"/>
+    <path d="M425 24h14v14h-14zM463 24h14v14h-14zM501 24h14v14h-14zM539 24h14v14h-14zM577 24h14v14h-14zM615 24h14v14h-14z"/>
+    <path d="M180 145h14v14h-14zM220 145h14v14h-14zM647 145h14v14h-14zM647 191h14v14h-14z"/>
+    <path d="M104 273h14v14h-14zM142 273h14v14h-14zM180 273h14v14h-14zM218 273h14v14h-14zM256 273h14v14h-14zM294 273h14v14h-14zM332 273h14v14h-14zM370 273h14v14h-14z"/>
+    <path d="M455 273h14v14h-14zM493 273h14v14h-14zM531 273h14v14h-14zM569 273h14v14h-14zM607 273h14v14h-14z"/>
+  </g>
+
+  <!-- Pac-Man, drawn with square pixel steps and an open mouth facing right. -->
+  <path fill="#ffe500" d="M82 137h15v-9h30v9h12v15h-27v12h-15v18h15v12h27v15h-12v9H97v-9H82v-12h-9v-18h-9v-30h9v-12h9z"/>
+
+  <!-- Three classic ghost silhouettes, each with stepped arcade feet. -->
+  <g transform="translate(335 112)">
+    <path fill="#f23836" d="M0 84V43a40 40 0 0 1 80 0v41H66V73H53v11H40V73H27v11H14V73H0z"/>
+    <path fill="#fff" d="M12 39a11 13 0 1 1 22 0v12H12zM47 39a11 13 0 1 1 22 0v12H47z"/>
+    <path fill="#162238" d="M21 43a5 6 0 1 1 10 0v7H21zM56 43a5 6 0 1 1 10 0v7H56z"/>
+  </g>
+  <g transform="translate(432 112)">
+    <path fill="#efa5cc" d="M0 84V43a40 40 0 0 1 80 0v41H66V73H53v11H40V73H27v11H14V73H0z"/>
+    <path fill="#fff" d="M12 39a11 13 0 1 1 22 0v12H12zM47 39a11 13 0 1 1 22 0v12H47z"/>
+    <path fill="#162238" d="M21 43a5 6 0 1 1 10 0v7H21zM56 43a5 6 0 1 1 10 0v7H56z"/>
+  </g>
+  <g transform="translate(529 112)">
+    <path fill="#12c4dc" d="M0 84V43a40 40 0 0 1 80 0v41H66V73H53v11H40V73H27v11H14V73H0z"/>
+    <path fill="#fff" d="M12 39a11 13 0 1 1 22 0v12H12zM47 39a11 13 0 1 1 22 0v12H47z"/>
+    <path fill="#162238" d="M21 43a5 6 0 1 1 10 0v7H21zM56 43a5 6 0 1 1 10 0v7H56z"/>
+  </g>
+</svg>
